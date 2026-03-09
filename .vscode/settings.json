@@ -1,0 +1,5 @@
+{
+    "appService.preDeployTask": "publish-release",
+    "appService.deploySubpath": "bin/Release/net9.0/publish",
+    "appService.defaultWebAppToDeploy": "/subscriptions/062465a9-a588-458c-8de6-193ba88e073d/resourceGroups/BrandonBlogDB/providers/Microsoft.Web/sites/BrandonECSABlog"
+}
